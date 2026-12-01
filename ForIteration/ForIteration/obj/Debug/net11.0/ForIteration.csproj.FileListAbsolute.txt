@@ -1,0 +1,17 @@
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/bin/Debug/net11.0/ForIteration
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/bin/Debug/net11.0/ForIteration.deps.json
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/bin/Debug/net11.0/ForIteration.runtimeconfig.json
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/bin/Debug/net11.0/ForIteration.runtimeconfig.dev.json
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/bin/Debug/net11.0/ForIteration.dll
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/bin/Debug/net11.0/ForIteration.pdb
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ForIteration.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ForIteration.AssemblyInfoInputs.cache
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ForIteration.AssemblyInfo.cs
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ForIteration.csproj.CoreCompileInputs.cache
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ForIteration.sourcelink.json
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ForIteration.dll
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/refint/ForIteration.dll
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ForIteration.pdb
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ForIteration.genruntimeconfig.cache
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ref/ForIteration.dll
+/Users/sasa/eschola/MSAcademy/ForIteration/ForIteration/obj/Debug/net11.0/ForItera.8C9640CC.Up2Date

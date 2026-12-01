@@ -1,0 +1,16 @@
+/Users/sasa/eschola/MSAcademy/Variables/bin/Debug/net11.0/Variables
+/Users/sasa/eschola/MSAcademy/Variables/bin/Debug/net11.0/Variables.deps.json
+/Users/sasa/eschola/MSAcademy/Variables/bin/Debug/net11.0/Variables.runtimeconfig.json
+/Users/sasa/eschola/MSAcademy/Variables/bin/Debug/net11.0/Variables.runtimeconfig.dev.json
+/Users/sasa/eschola/MSAcademy/Variables/bin/Debug/net11.0/Variables.dll
+/Users/sasa/eschola/MSAcademy/Variables/bin/Debug/net11.0/Variables.pdb
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/Variables.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/Variables.AssemblyInfoInputs.cache
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/Variables.AssemblyInfo.cs
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/Variables.csproj.CoreCompileInputs.cache
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/Variables.dll
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/refint/Variables.dll
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/Variables.pdb
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/Variables.genruntimeconfig.cache
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/ref/Variables.dll
+/Users/sasa/eschola/MSAcademy/Variables/obj/Debug/net11.0/Variables.csproj.Up2Date

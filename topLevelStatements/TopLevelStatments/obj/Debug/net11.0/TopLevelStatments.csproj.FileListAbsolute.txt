@@ -1,0 +1,17 @@
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/bin/Debug/net11.0/TopLevelStatments
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/bin/Debug/net11.0/TopLevelStatments.deps.json
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/bin/Debug/net11.0/TopLevelStatments.runtimeconfig.json
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/bin/Debug/net11.0/TopLevelStatments.runtimeconfig.dev.json
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/bin/Debug/net11.0/TopLevelStatments.dll
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/bin/Debug/net11.0/TopLevelStatments.pdb
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/TopLevelStatments.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/TopLevelStatments.AssemblyInfoInputs.cache
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/TopLevelStatments.AssemblyInfo.cs
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/TopLevelStatments.csproj.CoreCompileInputs.cache
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/TopLevelStatments.sourcelink.json
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/TopLevelStatments.dll
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/refint/TopLevelStatments.dll
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/TopLevelStatments.pdb
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/TopLevelStatments.genruntimeconfig.cache
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/ref/TopLevelStatments.dll
+/Users/sasa/eschola/MSAcademy/topLevelStatements/TopLevelStatments/obj/Debug/net11.0/TopLevel.94798E69.Up2Date

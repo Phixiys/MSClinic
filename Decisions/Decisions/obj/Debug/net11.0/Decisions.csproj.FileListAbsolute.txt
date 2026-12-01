@@ -1,0 +1,17 @@
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/bin/Debug/net11.0/Decisions
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/bin/Debug/net11.0/Decisions.deps.json
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/bin/Debug/net11.0/Decisions.runtimeconfig.json
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/bin/Debug/net11.0/Decisions.runtimeconfig.dev.json
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/bin/Debug/net11.0/Decisions.dll
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/bin/Debug/net11.0/Decisions.pdb
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/Decisions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/Decisions.AssemblyInfoInputs.cache
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/Decisions.AssemblyInfo.cs
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/Decisions.csproj.CoreCompileInputs.cache
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/Decisions.sourcelink.json
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/Decisions.dll
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/refint/Decisions.dll
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/Decisions.pdb
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/Decisions.genruntimeconfig.cache
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/ref/Decisions.dll
+/Users/sasa/eschola/MSAcademy/Decisions/Decisions/obj/Debug/net11.0/Decisions.csproj.Up2Date
